@@ -1,0 +1,87 @@
+{
+    "appTitle": "GramFund",
+    "nav": {
+        "home": "Home",
+        "dashboard": "Dashboard",
+        "admin": "Admin",
+        "logout": "Logout"
+    },
+    "home": {
+        "heroTitle": "Track Every Rupee For Your Village",
+        "heroSubtitle": "GramFund Transparency empowers citizens to monitor panchayat funds, track expenses, and ensure development reaches every corner.",
+        "viewDashboard": "View Dashboard",
+        "officialLogin": "Official Login",
+        "problem": "The Problem",
+        "problemDesc": "Lack of visibility into how government funds are allocated and spent at the local level leads to mistrust and inefficiency.",
+        "solution": "The Solution",
+        "solutionDesc": "A digital platform that records every allocation, expense, and raw material purchase, accessible to every citizen.",
+        "impact": "The Impact",
+        "impactDesc": "Increased accountability, reduced corruption, and better utilization of resources for village development.",
+        "howItWorks": "How It Works",
+        "step1": "Select Panchayat",
+        "step1Desc": "Choose your state, district, and panchayat to view specific data.",
+        "step2": "View Finances",
+        "step2Desc": "See total allocations vs. expenditure in easy-to-read charts.",
+        "step3": "Track Projects",
+        "step3Desc": "Drill down into specific projects and see material costs."
+    },
+    "dashboard": {
+        "title": "Financial Overview",
+        "selectPanchayat": "Select Panchayat:",
+        "allocated": "Total Allocated",
+        "spent": "Total Spent",
+        "remaining": "Remaining Balance",
+        "categoryChart": "Category-wise Expenditure",
+        "fundsChart": "Funds vs Spending",
+        "recentExpenses": "Recent Expenses & Projects",
+        "project": "Project Name",
+        "category": "Category",
+        "date": "Date",
+        "status": "Status",
+        "amount": "Amount"
+    },
+    "admin": {
+        "welcome": "Welcome, Admin",
+        "overview": "Overview",
+        "quickActions": "Quick Actions",
+        "importData": "Import Bulk Data",
+        "manageProjects": "Manage All Projects",
+        "recentActivity": "Recent Activity",
+        "needHelp": "Need Help?",
+        "template": "Download Template"
+    },
+    "projects": {
+        "search": "Search projects by name...",
+        "allCategories": "All Categories",
+        "allStatuses": "All Statuses",
+        "loading": "Loading projects...",
+        "noProjects": "No projects found.",
+        "page": "Page"
+    },
+    "import": {
+        "title": "Bulk Import Projects",
+        "dragDrop": "Click to upload CSV or Excel",
+        "supportedFormats": "Supported formats: .csv, .xlsx",
+        "cancel": "Cancel",
+        "startImport": "Start Import",
+        "importing": "Importing...",
+        "preview": "Data Preview (First 5 rows)",
+        "requiredColumns": "Required Columns:",
+        "success": "Projects imported successfully!",
+        "error": "Import failed",
+        "selectFile": "Please select a file first"
+    },
+    "status": {
+        "planned": "Planned",
+        "inProgress": "In Progress",
+        "completed": "Completed"
+    },
+    "login": {
+        "title": "Official Login",
+        "username": "Username",
+        "password": "Password",
+        "submit": "Login",
+        "demo": "Demo Credentials:",
+        "invalid": "Invalid credentials"
+    }
+}
